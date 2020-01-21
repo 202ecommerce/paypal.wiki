@@ -2,10 +2,10 @@ Welcome to the PayPal wiki!
 
 
 ## Product page on PrestaShop Addons:
-https://addons.prestashop.com/en/payment-card-wallet/1748-paypal-braintree-official.html
+https://addons.prestashop.com/en/payment-card-wallet/1748-paypal-official.html
 
 ## Module Documentation:
-https://addons.prestashop.com/documentation/ee767c22c12e349aab3767a6cf32f389644d5964
+https://help.202-ecommerce.com/wp-content/uploads/2019/12/User-guide-PayPal-PrestaShop-module-51.pdf
 
 ## Support:
 Please contact our support team via addons if you have any technical problem: 
