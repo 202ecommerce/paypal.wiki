@@ -1,6 +1,3 @@
-Welcome to the PayPal wiki!
-
-
 ## Product page on PrestaShop Addons:
 [PayPal Official for PrestaShop](https://addons.prestashop.com/en/payment-card-wallet/1748-paypal-official.html)
 
